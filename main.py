@@ -1,6 +1,5 @@
 import streamlit as st
-import plotly.express as px
-import pandas as pd
+import plotly.express as px import pandas as pd
 
 st.set_page_config(page_title="Dashboard",
                    layout="wide")
@@ -51,7 +50,7 @@ with maps:
                              lat="latitude",
                              lon="longitude",
                              mapbox_style="open-street-map",
-                             zoom=17,
+                             zoom=19,
                              hover_data=df)
     st.plotly_chart(fig3)
 
